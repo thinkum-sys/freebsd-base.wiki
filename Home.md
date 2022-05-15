@@ -10,7 +10,7 @@ The release files include base, kernel, and source files (no lib32, no tests, no
 FreeBSD dist00.dist.cloud.thinkum.space 13.1-RC6 FreeBSD 13.1-RC6 releng/13.1-n250146-cd651fcc491 GENERIC amd64
 ~~~~
 
-The `src.conf`, `src-env.conf`, `make.conf` and KERNCONF files for build are locally maintained at the build site, and may be published here shorlty, pursuant of a the determination of a suitable documentation format for describing the motivation in each configuration decision.
+The `src.conf`, `src-env.conf`, `make.conf` and KERNCONF files for build are locally maintained at the build site. In the interest of transparency, these configuration files for the build may be published here shorlty, pursuant of the determination of a suitable documentation format for describing the motivation in each configuration choice.
 
 The release sets include kernel and CD-ROM files created under the GENERIC kernel config and under a local kernel config colloquially denoted RIPARIAN. The base.txz file for each release set may be generally equivalent.
 
