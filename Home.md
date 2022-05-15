@@ -1,7 +1,7 @@
 Overview
 ========
 
-This GitHub repository was created for purpose of hosting any contributed patches on individual development branches of the FreeBSD base system (kernel and userspace). This development effort is not affiliated with the FreeBSD Project.
+This GitHub repository was created for purpose of hosting an individual patch on a single development branch of the FreeBSD base system (kernel and userspace). This development effort is not affiliated with the FreeBSD Project.
 
 One release has been produced, at this repository: [build/patch/releng/13.1/bootstrap-mk/e5184abbb](https://github.com/thinkum-sys/freebsd-base/releases/tag/untagged-36ea2ae9ea2546883c67). This release represents a local build under local configuration for the releng/13.1 sources at time of build, on the local patch branch [ci/patch/releng/13.1/bootstrap-mk](https://github.com/thinkum-sys/freebsd-base/tree/ci/patch/releng/13.1/bootstrap-mk). 
 
